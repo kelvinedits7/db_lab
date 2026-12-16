@@ -1,0 +1,13 @@
+DATABASE SYSTEMS — EXPERIMENT 12
+
+Student Name: DAKEY KELVIN KOJO
+Student ID: 202453083012
+
+This repository contains files prepared for Database Systems Experiment 12.
+
+Topics covered:
+1. Session variables and SELECT INTO
+2. Stored procedures
+3. Cursor operations
+4. Transaction management
+5. Price-threshold processing
