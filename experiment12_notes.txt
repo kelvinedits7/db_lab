@@ -11,3 +11,7 @@ Topics covered:
 3. Cursor operations
 4. Transaction management
 5. Price-threshold processing
+6. GitHub repository management
+7. File revision and commit history
+
+Status: Experiment 12 practical exercises completed.
